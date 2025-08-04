@@ -1,0 +1,19 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "name": "School_DB",
+            "database": "School_DB",
+            "username": "root",
+            "password": "Demajor@#12!",
+            "connectionTimeout": 30
+        }
+    ]
+}
